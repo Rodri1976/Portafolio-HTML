@@ -2,7 +2,7 @@
 Portafolio web personal orientado a demostrar mis habilidades como Backend Developer Junior y Data Engineer Junior, con foco en procesos ETL, bases de datos y servicios cloud.
 
 🔗 Portafolio online:
-https://Rodri1976.github.io/portafolio/
+https://rodri1976.github.io/Portafolio-HTML
 
 👨‍💻 Sobre mí
 Soy un profesional titulado con interés en el desarrollo backend, la ingeniería de datos y el análisis de información.
