@@ -85,6 +85,13 @@
     object-fit: cover;
 }
 
+.proyecto-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+
 /* FOOTER */
 footer {
     background-color: var(--dark);
@@ -212,7 +219,19 @@ body {
 }
 
 body {
-  padding-top: 50px;
+    padding-top: 55px;
 }
 
+@media (max-width: 768px) {
+    h1 {
+        font-size: 1.8rem;
+    }
 
+    h2 {
+        font-size: 1.1rem;
+    }
+
+    .proyecto-card img {
+        height: 180px;
+    }
+}
